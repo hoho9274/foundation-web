@@ -1,0 +1,27 @@
+name: Deploy Template
+
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: 'Target environment'
+        required: true
+        default: 'staging'
+        type: choice
+        options:
+          - staging
+          - production
+
+jobs:
+  deploy:
+    name: Deploy
+    runs-on: ubuntu-latest
+    environment: ${{ inputs.environment }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Deployment placeholder
+        run: |
+          echo "Replace this workflow with the actual deployment steps."
+          echo "Target environment: ${{ inputs.environment }}"

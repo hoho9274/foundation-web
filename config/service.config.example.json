@@ -1,0 +1,33 @@
+{
+  "services": {
+    "auth": {
+      "enabled": true,
+      "provider": "supabase"
+    },
+    "database": {
+      "enabled": true,
+      "provider": "supabase"
+    },
+    "push_notifications": {
+      "enabled": true,
+      "provider": "web-push"
+    },
+    "hosting": {
+      "enabled": true,
+      "provider": "vercel"
+    },
+    "email": {
+      "enabled": false,
+      "provider": "supabase (built-in email templates)"
+    },
+    "sms": {
+      "enabled": false,
+      "provider": "twilio (via supabase)",
+      "note": "Optional — only needed for phone OTP auth"
+    },
+    "monitoring": {
+      "enabled": false,
+      "provider": "vercel analytics (free tier)"
+    }
+  }
+}
