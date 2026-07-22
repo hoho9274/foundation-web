@@ -2,7 +2,7 @@
 project: foundation-web
 started: 2026-07-22
 phase: active
-last_updated: 2026-07-22T13:28:49Z
+last_updated: 2026-07-22T13:31:19Z
 last_trigger: sync
 required_sections: [overview, backlog_ref, design_index]
 ---
